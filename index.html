@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>과학기술정보통신부 | 대국민 주요 업무 안내 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 공식 안내 배너 -->
+  <div class="gov-banner" role="region" aria-label="공식 누리집 안내">
+    <div class="container gov-banner__inner">
+      <span class="gov-banner__badge">대한민국 정부</span>
+      <p class="gov-banner__text">과학기술정보통신부 주요 업무와 대국민 서비스를 한눈에 확인하는 정보전달 포털입니다.</p>
+    </div>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="과학기술정보통신부 포털 홈">
+        <div class="brand__mark" aria-hidden="true">MSIT</div>
+        <div class="brand__text">
+          <strong>과학기술정보통신부</strong>
+          <span>주요 업무 안내 포털</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="main-nav__list">
+          <li><a href="#tasks">6대 핵심 업무</a></li>
+          <li><a href="#policies">주요 정책·지표</a></li>
+          <li><a href="#services">국민·기업 지원</a></li>
+          <li><a href="#news">보도·알림</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- 모바일 내비게이션 -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴" hidden>
+      <a href="#tasks">6대 핵심 업무</a>
+      <a href="#policies">주요 정책·지표</a>
+      <a href="#services">국민·기업 지원</a>
+      <a href="#news">보도·알림</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Ministry of Science and ICT</span>
+          <h1>과학기술과 디지털 혁신으로<br />더 나은 내일을 만듭니다</h1>
+          <p class="hero__desc">
+            국가 연구개발(R&amp;D) 총괄부터 인공지능(AI)·통신 인프라·사이버 보안·우주항공까지,
+            국민의 삶과 국가 경쟁력을 높이는 과학기술정보통신부의 핵심 업무를 쉽게 찾아보세요.
+          </p>
+
+          <!-- 통합 검색 -->
+          <form class="search-box" id="portalSearchForm" role="search">
+            <label for="portalSearchInput" class="sr-only">업무, 정책, 지원사업 검색</label>
+            <input
+              type="search"
+              id="portalSearchInput"
+              placeholder="궁금한 업무나 정책을 검색해 보세요 (예: AI, R&D, 통신비, 보안, 우주)"
+              autocomplete="off"
+            />
+            <button type="submit">검색</button>
+          </form>
+          <div class="search-results" id="searchResults" hidden></div>
+
+          <div class="hero__quick-tags" aria-label="인기 검색어">
+            <span>추천 키워드:</span>
+            <button type="button" class="tag-btn" data-query="AI">인공지능(AI)</button>
+            <button type="button" class="tag-btn" data-query="R&D">국가 R&amp;D</button>
+            <button type="button" class="tag-btn" data-query="통신">통신·요금</button>
+            <button type="button" class="tag-btn" data-query="보안">사이버 보안</button>
+            <button type="button" class="tag-btn" data-query="우주">우주·미래기술</button>
+          </div>
+        </div>
+
+        <aside class="hero__summary" aria-label="부처 핵심 역할 요약">
+          <div class="hero-cat-card">
+            <img src="cat-tabby.jpg" alt="코리안숏헤어 고등어태비 고양이" />
+            <div class="hero-cat-card__caption">과학기술정보통신부 포털 마스코트 · 코리안숏헤어 고등어태비</div>
+          </div>
+          <div class="summary-card">
+            <h2>부처 핵심 미션</h2>
+            <ul>
+              <li>
+                <strong>과학기술 컨트롤타워</strong>
+                <span>국가 연구개발 예산 배분·조정 및 기초·원천연구 지원</span>
+              </li>
+              <li>
+                <strong>디지털 국가전략</strong>
+                <span>AI·데이터·클라우드 기반 산업 및 사회 디지털 전환</span>
+              </li>
+              <li>
+                <strong>안전한 초연결 사회</strong>
+                <span>5G·6G 통신망 고도화 및 국민 생활 밀착형 사이버 보안</span>
+              </li>
+              <li>
+                <strong>미래 성장동력 확보</strong>
+                <span>양자·첨단바이오·차세대 반도체·우주기술 육성</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6대 핵심 업무 -->
+    <section class="section" id="tasks">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CORE RESPONSIBILITIES</span>
+            <h2>과학기술정보통신부 6대 핵심 업무</h2>
+            <p>각 분야 카드를 선택하면 세부 추진 과제와 국민·기업 대상 지원 내용을 확인할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="tasks-grid" id="tasksGrid">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 정책 및 지표 -->
+    <section class="section section--alt" id="policies">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">KEY POLICIES &amp; IMPACT</span>
+            <h2>분야별 주요 정책 및 추진 방향</h2>
+            <p>국민이 체감하는 과학기술·디지털 정책의 핵심 목표를 분야별로 살펴보세요.</p>
+          </div>
+        </div>
+
+        <div class="policy-tabs" role="tablist" aria-label="정책 분야 선택">
+          <button class="policy-tab is-active" role="tab" aria-selected="true" data-tab="rd">과학기술·R&amp;D</button>
+          <button class="policy-tab" role="tab" aria-selected="false" data-tab="ai">AI·디지털</button>
+          <button class="policy-tab" role="tab" aria-selected="false" data-tab="ict">통신·플랫폼</button>
+          <button class="policy-tab" role="tab" aria-selected="false" data-tab="security">사이버 안전</button>
+        </div>
+
+        <div class="policy-panel" id="policyPanel">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 국민·기업 지원 서비스 -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CITIZEN &amp; BUSINESS SERVICES</span>
+            <h2>국민과 기업이 자주 찾는 지원 서비스</h2>
+            <p>일상생활과 연구·사업 현장에서 바로 활용할 수 있는 주요 안내 창구입니다.</p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__tag">국민 생활</div>
+            <h3>통신비 부담 완화 및 단말·요금 안내</h3>
+            <p>알뜰폰 활성화, 5G·LTE 중저가 요금제 확대, 취약계층 통신요금 감면 제도를 안내합니다.</p>
+            <span class="service-card__meta">대상: 전 국민 · 가계통신비 절감</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__tag">디지털 안전</div>
+            <h3>보이스피싱·스미싱 및 사이버 침해 대응</h3>
+            <p>악성 문자·전화 차단, 랜섬웨어 피해 예방, 중소기업 보안 점검 및 침해사고 신고를 지원합니다.</p>
+            <span class="service-card__meta">창구: 118 사이버민원센터 연계</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__tag">연구·기업</div>
+            <h3>국가 R&amp;D 과제 공모 및 기술사업화</h3>
+            <p>대학·출연연·중소벤처기업을 위한 기초·응용 연구과제 공고와 연구장비 공동활용 정보를 제공합니다.</p>
+            <span class="service-card__meta">대상: 연구자 · 스타트업 · 기업</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__tag">인재·문화</div>
+            <h3>디지털 배움터 및 국립과학관 체험</h3>
+            <p>전 국민 디지털 역량 교육(키오스크·AI 활용)과 전국 국립과학관 전시·과학문화 프로그램을 안내합니다.</p>
+            <span class="service-card__meta">대상: 학생 · 시니어 · 일반 국민</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 보도 및 알림 -->
+    <section class="section section--alt" id="news">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <span class="section-eyebrow">NEWS &amp; UPDATES</span>
+            <h2>주요 정책 소식</h2>
+            <p>과학기술정보통신부의 최신 정책 동향과 공지사항을 확인하세요.</p>
+          </div>
+          <div class="news-filters" role="group" aria-label="소식 분류 필터">
+            <button type="button" class="filter-btn is-active" data-filter="all">전체</button>
+            <button type="button" class="filter-btn" data-filter="science">과학기술</button>
+            <button type="button" class="filter-btn" data-filter="digital">AI·디지털</button>
+            <button type="button" class="filter-btn" data-filter="ict">통신·보안</button>
+          </div>
+        </div>
+
+        <div class="news-list" id="newsList">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">FAQ</span>
+            <h2>자주 묻는 질문</h2>
+            <p>과학기술정보통신부 업무와 관련해 국민들이 자주 문의하는 내용을 정리했습니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <strong>과학기술정보통신부 대국민 주요 업무 안내 포털</strong>
+        <p>세종특별자치시 갈매로 477 정부세종청사 4동 | 대표전화 1335 (정부민원안내콜센터 110)</p>
+        <p class="footer__note">본 포털은 과학기술정보통신부의 주요 업무와 정책을 국민에게 알기 쉽게 소개하기 위해 제작된 정보전달 웹 포털입니다.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#tasks">6대 핵심 업무</a>
+        <a href="#policies">주요 정책</a>
+        <a href="#services">국민·기업 지원</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 업무 상세 모달 -->
+  <div class="modal-backdrop" id="taskModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal__header">
+        <span class="modal__badge" id="modalBadge">분야</span>
+        <button type="button" class="modal__close" id="modalCloseBtn" aria-label="닫기">&times;</button>
+      </div>
+      <h3 class="modal__title" id="modalTitle">업무 제목</h3>
+      <p class="modal__summary" id="modalSummary"></p>
+      <div class="modal__section">
+        <h4>주요 추진 과제</h4>
+        <ul id="modalInitiatives"></ul>
+      </div>
+      <div class="modal__section">
+        <h4>국민·기업 체감 혜택</h4>
+        <p id="modalBenefit"></p>
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="btn-primary" id="modalConfirmBtn">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
